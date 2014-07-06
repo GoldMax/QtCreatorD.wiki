@@ -15,3 +15,7 @@
 4. Compiler: `DMD`   
 5. Qt version: `None`   
 6. Make default   
+
+### Disable debugging helpers
+1. Tools -> Options... -> Debugger -> Locals & Expressions
+2. Uncheck `Use Debugging Helper`
