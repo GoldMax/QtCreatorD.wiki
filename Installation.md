@@ -7,8 +7,9 @@
 3. Make QtCreator   
     `cd qtcreator-3.0.1/src && qmake -r && make && cd ../../`   
     Note: if `make` halted with error `cannot find -lqbscore`, just copy all files from `qtcreator-3.0.1/src/shared/qbs/lib` into the `qtcreator-3.0.1/lib/qtcreator` directory and run `make` again.
-4. Clone QtCreatorD repository   
-    `git clone https://github.com/GoldMax/QtCreatorD.git`  
+4. Clone QtCreatorD repository and checkout '3.0.1' tag   
+    `git clone https://github.com/GoldMax/QtCreatorD.git`    
+    `cd QtCreatorD && git checkout tags/3.0.1 && cd ..`  
 5. Copy the `deditor` and `dprojectmanager` directories into the `src/plugins` folder of the QtCreator directory.  
     `cp -a QtCreatorD/deditor qtcreator-3.0.1/src/plugins`  
     `cp -a QtCreatorD/dprojectmanager qtcreator-3.0.1/src/plugins`  
