@@ -19,3 +19,7 @@
 ### Disable debugging helpers
 1. Tools -> Options... -> Debugger -> Locals & Expressions
 2. Uncheck `Use Debugging Helper`
+
+### Disable SIGUSR1 and SIGUSR2
+1. Tools -> Options... -> Debugger -> GDB
+2. Enter `handle SIGUSR1 pass nostop noprint` and `handle SIGUSR2 pass nostop noprint` in "Debugging Helper Customization"
