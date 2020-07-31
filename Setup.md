@@ -5,8 +5,8 @@
 4. Compiler path: _full path to dmd_   
 5. Make path:  _full path to dmd_   
 6. Error parser -> Custom -> Custom Parser Settings ...
-    * Error message capture pattern: `(.*)[(](\d+)[)]: (.*)$` ( or `(.*)[(](\d+)[)]: Error: (.*)$`)       
-    * Error message: `main.d(8): Error: undefined identifier s`
+    * Error message capture pattern: `(.*)[(](\d+)[)]: (.*)` ( or `(.*)[(](\d+)[)]: Error: (.*)`)       
+    * Error message: `src/main.d(8): Error: undefined identifier s`
 
 ### Kit settings     
 1. Tools -> Options... -> Build & Run -> Kits   
